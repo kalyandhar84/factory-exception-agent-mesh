@@ -1,0 +1,5 @@
+recursive-include src/factory_mesh/knowledge *.md
+recursive-include src/factory_mesh/schemas *.json
+include README.md
+include LICENSE
+include VERSION

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openfactory.ai/schemas/a2a-agent-card.schema.json",
+  "title": "Factory Mesh A2A Agent Card",
+  "type": "object",
+  "required": ["schema_version", "agent_id", "name", "description", "endpoint", "capabilities"],
+  "properties": {
+    "schema_version": {"type": "string"},
+    "agent_id": {"type": "string"},
+    "name": {"type": "string"},
+    "description": {"type": "string"},
+    "endpoint": {"type": "string"},
+    "capabilities": {"type": "array", "items": {"type": "string"}},
+    "modalities": {"type": "array", "items": {"type": "string"}},
+    "input_contract": {"type": "object"},
+    "output_contract": {"type": "object"},
+    "trust_boundary": {"type": "string"}
+  }
+}

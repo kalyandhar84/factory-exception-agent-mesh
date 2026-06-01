@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openfactory.ai/schemas/factory-exception-triage-result.schema.json",
+  "title": "Factory Exception Triage Result",
+  "type": "object",
+  "required": [
+    "triage_id",
+    "created_at",
+    "site_id",
+    "line_id",
+    "exception_type",
+    "severity",
+    "priority_score",
+    "confidence",
+    "summary",
+    "recommended_actions",
+    "human_approval_required",
+    "evidence_cards",
+    "a2a_messages"
+  ],
+  "additionalProperties": true,
+  "properties": {
+    "triage_id": {"type": "string"},
+    "created_at": {"type": "string"},
+    "site_id": {"type": "string"},
+    "line_id": {"type": "string"},
+    "exception_type": {"type": "string"},
+    "severity": {"type": "string", "enum": ["info", "low", "medium", "high", "critical"]},
+    "priority_score": {"type": "number", "minimum": 0, "maximum": 100},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+    "summary": {"type": "string"},
+    "recommended_actions": {"type": "array", "items": {"type": "string"}},
+    "human_approval_required": {"type": "boolean"},
+    "evidence_cards": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/evidence_card"}
+    },
+    "a2a_messages": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/a2a_message"}
+    }
+  },
+  "$defs": {
+    "evidence_card": {
+      "type": "object",
+      "required": ["agent_id", "title", "severity", "confidence", "summary", "facts", "recommendations", "source_event_ids"],
+      "properties": {
+        "agent_id": {"type": "string"},
+        "title": {"type": "string"},
+        "severity": {"type": "string"},
+        "confidence": {"type": "number"},
+        "summary": {"type": "string"},
+        "facts": {"type": "array", "items": {"type": "string"}},
+        "recommendations": {"type": "array", "items": {"type": "string"}},
+        "source_event_ids": {"type": "array", "items": {"type": "string"}},
+        "data": {"type": "object"}
+      }
+    },
+    "a2a_message": {
+      "type": "object",
+      "required": ["message_id", "timestamp", "sender", "recipient", "intent", "content"],
+      "properties": {
+        "message_id": {"type": "string"},
+        "timestamp": {"type": "string"},
+        "sender": {"type": "string"},
+        "recipient": {"type": "string"},
+        "intent": {"type": "string"},
+        "content": {"type": "object"}
+      }
+    }
+  }
+}

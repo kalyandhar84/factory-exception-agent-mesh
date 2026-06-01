@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Factory Exception Agent Mesh Dashboard</title>
+<style>
+:root { --bg: #0f172a; --panel: #111827; --card: #1f2937; --ink: #e5e7eb; --muted: #94a3b8; --accent: #38bdf8; --warn: #f59e0b; --bad: #ef4444; --good: #22c55e; }
+body { margin: 0; font-family: Inter, Segoe UI, Arial, sans-serif; background: var(--bg); color: var(--ink); }
+a { color: var(--accent); }
+.hero { padding: 48px 56px 24px; background: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #083344 100%); }
+.hero h1 { margin: 0; font-size: 42px; line-height: 1.05; }
+.hero p { max-width: 1040px; font-size: 18px; color: var(--muted); }
+.wrap { padding: 24px 56px 56px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.card { background: var(--card); border: 1px solid #334155; border-radius: 16px; padding: 18px; box-shadow: 0 20px 36px rgba(0,0,0,.20); }
+.card h3 { margin: 0 0 10px; }
+.metric { font-size: 34px; font-weight: 800; color: var(--accent); }
+.muted { color: var(--muted); }
+.badge { display: inline-block; border-radius: 999px; padding: 4px 10px; margin: 2px; font-size: 12px; background: #334155; color: var(--ink); }
+.badge.high, .badge.critical { background: rgba(239, 68, 68, .25); color: #fecaca; }
+.badge.medium { background: rgba(245, 158, 11, .25); color: #fde68a; }
+.badge.info, .badge.low { background: rgba(34, 197, 94, .18); color: #bbf7d0; }
+.table { width: 100%; border-collapse: collapse; overflow: hidden; border-radius: 12px; }
+.table th, .table td { padding: 10px 12px; border-bottom: 1px solid #334155; text-align: left; vertical-align: top; }
+.table th { background: #020617; color: #bfdbfe; }
+.timeline { border-left: 3px solid var(--accent); padding-left: 18px; }
+.timeline-item { margin: 0 0 16px; }
+.kbd { font-family: Consolas, monospace; background: #020617; padding: 2px 7px; border-radius: 6px; }
+.layer { border: 1px solid #334155; border-radius: 18px; padding: 18px; margin-bottom: 18px; background: rgba(15,23,42,.72); }
+.layer h2 { margin-top: 0; }
+.node-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+.node { background: #1f2937; border: 1px solid #475569; border-radius: 14px; padding: 14px; min-height: 74px; }
+.node strong { display: block; color: #f8fafc; }
+.arrow { text-align: center; color: var(--accent); font-weight: 800; margin: 10px 0; }
+.footer { padding: 24px 56px; color: var(--muted); border-top: 1px solid #334155; }
+</style>
+</head>
+<body>
+<section class="hero">
+<h1>Factory Exception Agent Mesh</h1>
+<p>Agentic manufacturing exception command center with production, quality, maintenance, supply, safety, and supervisor agents. This dashboard is generated from local synthetic events and an explainable triage result.</p>
+<p><a href="architecture.html">Open Architecture Page</a></p>
+</section>
+<main class="wrap">
+<section class="grid">
+<div class="card"><h3>Exception Type</h3><div class="metric">quality_escape_risk</div><p class="muted">Quality Escape Risk detected on line-a at plant-01. Top risk comes from quality containment assessment with overall severity critical.</p></div>
+<div class="card"><h3>Severity</h3><div class="metric">critical</div><p><span class="badge critical">priority 100.0</span></p></div>
+<div class="card"><h3>Confidence</h3><div class="metric">0.762</div><p class="muted">Human approval required: True</p></div>
+<div class="card"><h3>Events</h3><div class="metric">80</div><p class="muted">Across 3 lines and 25 assets</p></div>
+</section>
+<section class="grid" style="margin-top:16px">
+<div class="card"><h3>Event Type Mix</h3><span class='badge'>production.line.status: 10</span><span class='badge'>workforce.shift.note: 8</span><span class='badge'>inventory.material.status: 1</span><span class='badge'>maintenance.alarm.raised: 14</span><span class='badge'>safety.observation: 8</span><span class='badge'>process.sensor.anomaly: 13</span><span class='badge'>quality.defect.detected: 16</span><span class='badge'>production.kpi.snapshot: 8</span><span class='badge'>supply.lot.risk: 2</span></div>
+<div class="card"><h3>Severity Mix</h3><span class='badge info'>info: 38</span><span class='badge medium'>medium: 35</span><span class='badge high'>high: 7</span></div>
+</section>
+<section class="card" style="margin-top:16px">
+<h2>Recommended Actions</h2>
+<ol><li>Start containment for suspect product and hold affected lots until the quality leader approves disposition.</li><li>Dispatch maintenance to inspect the linked asset and confirm whether production can continue safely.</li><li>Trace material usage by lot and block further consumption of suspect material until reviewed.</li><li>Create a single exception record with evidence cards, owner, due time, and human approval checkpoint.</li></ol>
+</section>
+<section style="margin-top:16px">
+<h2>Agent Evidence Cards</h2>
+<div class="grid">
+<div class="card">
+<h3>Production impact assessment</h3>
+<p><span class="badge high">high</span><span class="badge">confidence 0.87</span></p>
+<p>Production impact is high for line-a with 79 minute maximum delay.</p>
+<h4>Facts</h4><ul><li>Production events reviewed: 8</li><li>Average OEE observed: 71.1%</li><li>Maximum schedule delay: 79 minutes</li><li>Stopped events: 0</li><li>Running at risk or minor stop events: 5</li></ul>
+<h4>Recommendations</h4><ul><li>Open a supervisor led production exception and protect downstream customer commitments.</li><li>Compare current order progress against the next four hours of schedule demand.</li></ul>
+</div>
+
+<div class="card">
+<h3>Quality containment assessment</h3>
+<p><span class="badge critical">critical</span><span class="badge">confidence 0.91</span></p>
+<p>Quality risk is critical; top defect is dimension_out_of_tolerance with max scrap 12.00%.</p>
+<h4>Facts</h4><ul><li>Quality defect events reviewed: 13</li><li>Maximum scrap rate: 12.00%</li><li>Most common defect code: dimension_out_of_tolerance</li><li>Medium or higher quality events: 12</li></ul>
+<h4>Recommendations</h4><ul><li>Start containment for suspect product and hold affected lots until disposition.</li><li>Compare defect pattern against control plan, inspection records, and recent process changes.</li></ul>
+</div>
+
+<div class="card">
+<h3>Maintenance and asset health assessment</h3>
+<p><span class="badge high">high</span><span class="badge">confidence 0.89</span></p>
+<p>Maintenance risk is high; top alarm VIB-221, max z score 5.11.</p>
+<h4>Facts</h4><ul><li>Maintenance alarms reviewed: 7</li><li>Sensor anomalies reviewed: 10</li><li>Maximum repeated alarm count in two hours: 7</li><li>Maximum anomaly z score: 5.11</li><li>Most frequent alarm code: VIB-221</li></ul>
+<h4>Recommendations</h4><ul><li>Dispatch maintenance to inspect the equipment before continuing extended production.</li><li>Review the alarm history and verify whether the asset should be locked out under local procedure.</li></ul>
+</div>
+
+<div class="card">
+<h3>Supply and lot traceability assessment</h3>
+<p><span class="badge high">high</span><span class="badge">confidence 0.84</span></p>
+<p>Supply risk is high with 2 lot risk events and 0 shortage signals.</p>
+<h4>Facts</h4><ul><li>Supplier lot risk events: 2</li><li>Material shortage risk events: 0</li><li>Context lot id: lot-supplier-red-7741</li><li>Most referenced supplier: supplier-red</li></ul>
+<h4>Recommendations</h4><ul><li>Quarantine suspect material and validate where used before additional consumption.</li><li>Ask supplier quality to review incoming inspection records and lot genealogy.</li></ul>
+</div>
+
+<div class="card">
+<h3>Safety and human risk assessment</h3>
+<p><span class="badge info">info</span><span class="badge">confidence 0.3</span></p>
+<p>Safety risk is info with 0 near miss observations.</p>
+<h4>Facts</h4><ul><li>Safety observations reviewed: 0</li><li>Near miss observations: 0</li><li>Medium or higher safety events: 0</li></ul>
+<h4>Recommendations</h4><ul><li>No immediate safety escalation indicated from current evidence.</li></ul>
+</div>
+</div>
+</section>
+<section class="card" style="margin-top:16px">
+<h2>A2A Message Trace</h2>
+<table class="table"><thead><tr><th>Sender</th><th>Recipient</th><th>Intent</th><th>Summary</th></tr></thead><tbody><tr><td>supervisor-agent</td><td>production-agent</td><td>request_evidence</td><td>Assess your domain risk for line-a</td></tr><tr><td>production-agent</td><td>supervisor-agent</td><td>evidence_response</td><td>Production impact is high for line-a with 79 minute maximum delay.</td></tr><tr><td>supervisor-agent</td><td>quality-agent</td><td>request_evidence</td><td>Assess your domain risk for line-a</td></tr><tr><td>quality-agent</td><td>supervisor-agent</td><td>evidence_response</td><td>Quality risk is critical; top defect is dimension_out_of_tolerance with max scrap 12.00%.</td></tr><tr><td>supervisor-agent</td><td>maintenance-agent</td><td>request_evidence</td><td>Assess your domain risk for line-a</td></tr><tr><td>maintenance-agent</td><td>supervisor-agent</td><td>evidence_response</td><td>Maintenance risk is high; top alarm VIB-221, max z score 5.11.</td></tr><tr><td>supervisor-agent</td><td>supply-agent</td><td>request_evidence</td><td>Assess your domain risk for line-a</td></tr><tr><td>supply-agent</td><td>supervisor-agent</td><td>evidence_response</td><td>Supply risk is high with 2 lot risk events and 0 shortage signals.</td></tr><tr><td>supervisor-agent</td><td>safety-agent</td><td>request_evidence</td><td>Assess your domain risk for line-a</td></tr><tr><td>safety-agent</td><td>supervisor-agent</td><td>evidence_response</td><td>Safety risk is info with 0 near miss observations.</td></tr></tbody></table>
+</section>
+<section class="card" style="margin-top:16px">
+<h2>Recent Event Timeline</h2>
+<table class="table"><thead><tr><th>Time</th><th>Line</th><th>Event</th><th>Severity</th><th>Source</th></tr></thead><tbody><tr><td>2026-06-01T13:25:57Z</td><td>line-a</td><td>production.line.status</td><td><span class='badge info'>info</span></td><td>mes</td></tr><tr><td>2026-06-01T13:27:57Z</td><td>line-a</td><td>quality.defect.detected</td><td><span class='badge medium'>medium</span></td><td>qms</td></tr><tr><td>2026-06-01T13:29:57Z</td><td>line-a</td><td>process.sensor.anomaly</td><td><span class='badge medium'>medium</span></td><td>historian</td></tr><tr><td>2026-06-01T13:31:57Z</td><td>line-b</td><td>workforce.shift.note</td><td><span class='badge info'>info</span></td><td>shift_log</td></tr><tr><td>2026-06-01T13:33:57Z</td><td>line-a</td><td>quality.defect.detected</td><td><span class='badge medium'>medium</span></td><td>qms</td></tr><tr><td>2026-06-01T13:35:57Z</td><td>line-a</td><td>supply.lot.risk</td><td><span class='badge medium'>medium</span></td><td>erp</td></tr><tr><td>2026-06-01T13:37:57Z</td><td>line-a</td><td>quality.defect.detected</td><td><span class='badge high'>high</span></td><td>qms</td></tr><tr><td>2026-06-01T13:39:57Z</td><td>line-a</td><td>maintenance.alarm.raised</td><td><span class='badge medium'>medium</span></td><td>cmms</td></tr><tr><td>2026-06-01T13:41:57Z</td><td>line-a</td><td>production.kpi.snapshot</td><td><span class='badge info'>info</span></td><td>mes</td></tr><tr><td>2026-06-01T13:43:57Z</td><td>line-a</td><td>process.sensor.anomaly</td><td><span class='badge medium'>medium</span></td><td>historian</td></tr><tr><td>2026-06-01T13:45:57Z</td><td>line-a</td><td>process.sensor.anomaly</td><td><span class='badge info'>info</span></td><td>historian</td></tr><tr><td>2026-06-01T13:47:57Z</td><td>line-c</td><td>maintenance.alarm.raised</td><td><span class='badge medium'>medium</span></td><td>cmms</td></tr><tr><td>2026-06-01T13:49:57Z</td><td>line-c</td><td>workforce.shift.note</td><td><span class='badge info'>info</span></td><td>shift_log</td></tr><tr><td>2026-06-01T13:51:57Z</td><td>line-a</td><td>maintenance.alarm.raised</td><td><span class='badge high'>high</span></td><td>cmms</td></tr><tr><td>2026-06-01T13:53:57Z</td><td>line-a</td><td>quality.defect.detected</td><td><span class='badge medium'>medium</span></td><td>qms</td></tr><tr><td>2026-06-01T13:55:57Z</td><td>line-a</td><td>maintenance.alarm.raised</td><td><span class='badge high'>high</span></td><td>cmms</td></tr><tr><td>2026-06-01T13:57:57Z</td><td>line-c</td><td>quality.defect.detected</td><td><span class='badge info'>info</span></td><td>qms</td></tr><tr><td>2026-06-01T13:59:57Z</td><td>line-b</td><td>safety.observation</td><td><span class='badge medium'>medium</span></td><td>ehs</td></tr><tr><td>2026-06-01T14:01:57Z</td><td>line-c</td><td>maintenance.alarm.raised</td><td><span class='badge medium'>medium</span></td><td>cmms</td></tr><tr><td>2026-06-01T14:03:57Z</td><td>line-c</td><td>production.kpi.snapshot</td><td><span class='badge info'>info</span></td><td>mes</td></tr><tr><td>2026-06-01T14:05:57Z</td><td>line-c</td><td>production.line.status</td><td><span class='badge info'>info</span></td><td>mes</td></tr><tr><td>2026-06-01T14:07:57Z</td><td>line-b</td><td>safety.observation</td><td><span class='badge info'>info</span></td><td>ehs</td></tr><tr><td>2026-06-01T14:09:57Z</td><td>line-a</td><td>production.line.status</td><td><span class='badge info'>info</span></td><td>mes</td></tr><tr><td>2026-06-01T14:11:57Z</td><td>line-b</td><td>safety.observation</td><td><span class='badge medium'>medium</span></td><td>ehs</td></tr><tr><td>2026-06-01T14:13:57Z</td><td>line-c</td><td>process.sensor.anomaly</td><td><span class='badge info'>info</span></td><td>historian</td></tr><tr><td>2026-06-01T14:15:57Z</td><td>line-b</td><td>safety.observation</td><td><span class='badge medium'>medium</span></td><td>ehs</td></tr><tr><td>2026-06-01T14:17:57Z</td><td>line-b</td><td>process.sensor.anomaly</td><td><span class='badge info'>info</span></td><td>historian</td></tr><tr><td>2026-06-01T14:19:57Z</td><td>line-b</td><td>workforce.shift.note</td><td><span class='badge info'>info</span></td><td>shift_log</td></tr><tr><td>2026-06-01T14:21:57Z</td><td>line-b</td><td>production.kpi.snapshot</td><td><span class='badge info'>info</span></td><td>mes</td></tr><tr><td>2026-06-01T14:23:57Z</td><td>line-c</td><td>process.sensor.anomaly</td><td><span class='badge info'>info</span></td><td>historian</td></tr><tr><td>2026-06-01T14:25:57Z</td><td>line-a</td><td>process.sensor.anomaly</td><td><span class='badge info'>info</span></td><td>historian</td></tr><tr><td>2026-06-01T14:27:57Z</td><td>line-b</td><td>quality.defect.detected</td><td><span class='badge medium'>medium</span></td><td>qms</td></tr><tr><td>2026-06-01T14:29:57Z</td><td>line-a</td><td>safety.observation</td><td><span class='badge medium'>medium</span></td><td>ehs</td></tr><tr><td>2026-06-01T14:31:57Z</td><td>line-b</td><td>workforce.shift.note</td><td><span class='badge info'>info</span></td><td>shift_log</td></tr><tr><td>2026-06-01T14:33:57Z</td><td>line-c</td><td>production.kpi.snapshot</td><td><span class='badge info'>info</span></td><td>mes</td></tr><tr><td>2026-06-01T14:35:57Z</td><td>line-a</td><td>quality.defect.detected</td><td><span class='badge info'>info</span></td><td>qms</td></tr><tr><td>2026-06-01T14:37:57Z</td><td>line-b</td><td>production.kpi.snapshot</td><td><span class='badge info'>info</span></td><td>mes</td></tr><tr><td>2026-06-01T14:39:57Z</td><td>line-b</td><td>production.kpi.snapshot</td><td><span class='badge info'>info</span></td><td>mes</td></tr><tr><td>2026-06-01T14:41:57Z</td><td>line-a</td><td>production.line.status</td><td><span class='badge info'>info</span></td><td>mes</td></tr><tr><td>2026-06-01T14:43:57Z</td><td>line-c</td><td>production.kpi.snapshot</td><td><span class='badge info'>info</span></td><td>mes</td></tr></tbody></table>
+</section>
+</main>
+<footer class="footer">Generated locally by Factory Exception Agent Mesh. This is a reference implementation and not a certified MES, QMS, CMMS, EHS, or safety system.</footer>
+</body>
+</html>

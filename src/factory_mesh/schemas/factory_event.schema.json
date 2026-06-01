@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://openfactory.ai/schemas/factory-event.schema.json",
+  "title": "Factory Exception Event",
+  "type": "object",
+  "required": ["event_id", "event_time", "event_type", "site_id", "line_id", "source_system", "payload"],
+  "additionalProperties": true,
+  "properties": {
+    "event_id": {"type": "string", "minLength": 3},
+    "event_time": {"type": "string"},
+    "event_type": {"type": "string"},
+    "site_id": {"type": "string"},
+    "line_id": {"type": "string"},
+    "source_system": {"type": "string"},
+    "severity": {"type": "string", "enum": ["info", "low", "medium", "high", "critical"]},
+    "equipment_id": {"type": ["string", "null"]},
+    "order_id": {"type": ["string", "null"]},
+    "product_id": {"type": ["string", "null"]},
+    "lot_id": {"type": ["string", "null"]},
+    "shift_id": {"type": ["string", "null"]},
+    "payload": {"type": "object"}
+  }
+}

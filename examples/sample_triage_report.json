@@ -1,0 +1,376 @@
+{
+  "a2a_messages": [
+    {
+      "content": {
+        "context": {
+          "equipment_id": "press-017",
+          "line_id": "line-a",
+          "lot_id": "lot-supplier-red-7741",
+          "order_id": "mo-2026-0601-042",
+          "product_id": "product-alpha",
+          "site_id": "plant-01"
+        },
+        "question": "Assess your domain risk for line-a"
+      },
+      "intent": "request_evidence",
+      "message_id": "msg-bc298385a46a",
+      "recipient": "production-agent",
+      "sender": "supervisor-agent",
+      "timestamp": "2026-06-01T18:06:00Z"
+    },
+    {
+      "content": {
+        "confidence": 0.87,
+        "severity": "high",
+        "source_event_ids": [
+          "evt-521872ae953b",
+          "evt-e047ad63e5c0",
+          "evt-5bf6e945f286",
+          "evt-609e4fd4b6ea",
+          "evt-27b006c69b99",
+          "evt-7096299a190f",
+          "evt-327c2b3ae9dc",
+          "evt-820d07d9fe37"
+        ],
+        "summary": "Production impact is high for line-a with 79 minute maximum delay.",
+        "title": "Production impact assessment"
+      },
+      "intent": "evidence_response",
+      "message_id": "msg-d96e37b57396",
+      "recipient": "supervisor-agent",
+      "sender": "production-agent",
+      "timestamp": "2026-06-01T18:06:00Z"
+    },
+    {
+      "content": {
+        "context": {
+          "equipment_id": "press-017",
+          "line_id": "line-a",
+          "lot_id": "lot-supplier-red-7741",
+          "order_id": "mo-2026-0601-042",
+          "product_id": "product-alpha",
+          "site_id": "plant-01"
+        },
+        "question": "Assess your domain risk for line-a"
+      },
+      "intent": "request_evidence",
+      "message_id": "msg-af6d24bb0277",
+      "recipient": "quality-agent",
+      "sender": "supervisor-agent",
+      "timestamp": "2026-06-01T18:06:00Z"
+    },
+    {
+      "content": {
+        "confidence": 0.91,
+        "severity": "critical",
+        "source_event_ids": [
+          "evt-38a8355cb762",
+          "evt-dc95a57d889f",
+          "evt-d67782eb13c0",
+          "evt-6ce209118a29",
+          "evt-8ca652f12c96",
+          "evt-fd5791d0f30f",
+          "evt-a4b8eb2788e9",
+          "evt-7d47bae2872d",
+          "evt-0a9f095e1591",
+          "evt-a04aa1c79a1e",
+          "evt-ff5152d7629f",
+          "evt-32197fb23201"
+        ],
+        "summary": "Quality risk is critical; top defect is dimension_out_of_tolerance with max scrap 12.00%.",
+        "title": "Quality containment assessment"
+      },
+      "intent": "evidence_response",
+      "message_id": "msg-4abd39e0091b",
+      "recipient": "supervisor-agent",
+      "sender": "quality-agent",
+      "timestamp": "2026-06-01T18:06:00Z"
+    },
+    {
+      "content": {
+        "context": {
+          "equipment_id": "press-017",
+          "line_id": "line-a",
+          "lot_id": "lot-supplier-red-7741",
+          "order_id": "mo-2026-0601-042",
+          "product_id": "product-alpha",
+          "site_id": "plant-01"
+        },
+        "question": "Assess your domain risk for line-a"
+      },
+      "intent": "request_evidence",
+      "message_id": "msg-cdec1617ae2c",
+      "recipient": "maintenance-agent",
+      "sender": "supervisor-agent",
+      "timestamp": "2026-06-01T18:06:00Z"
+    },
+    {
+      "content": {
+        "confidence": 0.89,
+        "severity": "high",
+        "source_event_ids": [
+          "evt-bb54ddd9d06f",
+          "evt-47c221919629",
+          "evt-2dd2aaa0806e",
+          "evt-35565a24cdf4",
+          "evt-ff98470902a8",
+          "evt-41e6aa01202a",
+          "evt-152268b194a6",
+          "evt-fcf1efeb8de8",
+          "evt-698981baf761",
+          "evt-36686d93d7cb",
+          "evt-5db68e2e5a73",
+          "evt-46e5c4eb1d40"
+        ],
+        "summary": "Maintenance risk is high; top alarm VIB-221, max z score 5.11.",
+        "title": "Maintenance and asset health assessment"
+      },
+      "intent": "evidence_response",
+      "message_id": "msg-d10e7fede2e6",
+      "recipient": "supervisor-agent",
+      "sender": "maintenance-agent",
+      "timestamp": "2026-06-01T18:06:00Z"
+    },
+    {
+      "content": {
+        "context": {
+          "equipment_id": "press-017",
+          "line_id": "line-a",
+          "lot_id": "lot-supplier-red-7741",
+          "order_id": "mo-2026-0601-042",
+          "product_id": "product-alpha",
+          "site_id": "plant-01"
+        },
+        "question": "Assess your domain risk for line-a"
+      },
+      "intent": "request_evidence",
+      "message_id": "msg-7df193fb391d",
+      "recipient": "supply-agent",
+      "sender": "supervisor-agent",
+      "timestamp": "2026-06-01T18:06:00Z"
+    },
+    {
+      "content": {
+        "confidence": 0.84,
+        "severity": "high",
+        "source_event_ids": [
+          "evt-d0ef98e1acdb",
+          "evt-88477f95d90c"
+        ],
+        "summary": "Supply risk is high with 2 lot risk events and 0 shortage signals.",
+        "title": "Supply and lot traceability assessment"
+      },
+      "intent": "evidence_response",
+      "message_id": "msg-4861f3e39d92",
+      "recipient": "supervisor-agent",
+      "sender": "supply-agent",
+      "timestamp": "2026-06-01T18:06:00Z"
+    },
+    {
+      "content": {
+        "context": {
+          "equipment_id": "press-017",
+          "line_id": "line-a",
+          "lot_id": "lot-supplier-red-7741",
+          "order_id": "mo-2026-0601-042",
+          "product_id": "product-alpha",
+          "site_id": "plant-01"
+        },
+        "question": "Assess your domain risk for line-a"
+      },
+      "intent": "request_evidence",
+      "message_id": "msg-fb79e17ce364",
+      "recipient": "safety-agent",
+      "sender": "supervisor-agent",
+      "timestamp": "2026-06-01T18:06:00Z"
+    },
+    {
+      "content": {
+        "confidence": 0.3,
+        "severity": "info",
+        "source_event_ids": [],
+        "summary": "Safety risk is info with 0 near miss observations.",
+        "title": "Safety and human risk assessment"
+      },
+      "intent": "evidence_response",
+      "message_id": "msg-4c26b5aa01a0",
+      "recipient": "supervisor-agent",
+      "sender": "safety-agent",
+      "timestamp": "2026-06-01T18:06:00Z"
+    }
+  ],
+  "confidence": 0.762,
+  "created_at": "2026-06-01T18:06:00Z",
+  "evidence_cards": [
+    {
+      "agent_id": "production-agent",
+      "confidence": 0.87,
+      "data": {
+        "average_oee_pct": 71.1375,
+        "max_delay_minutes": 79.0
+      },
+      "facts": [
+        "Production events reviewed: 8",
+        "Average OEE observed: 71.1%",
+        "Maximum schedule delay: 79 minutes",
+        "Stopped events: 0",
+        "Running at risk or minor stop events: 5"
+      ],
+      "recommendations": [
+        "Open a supervisor led production exception and protect downstream customer commitments.",
+        "Compare current order progress against the next four hours of schedule demand."
+      ],
+      "severity": "high",
+      "source_event_ids": [
+        "evt-521872ae953b",
+        "evt-e047ad63e5c0",
+        "evt-5bf6e945f286",
+        "evt-609e4fd4b6ea",
+        "evt-27b006c69b99",
+        "evt-7096299a190f",
+        "evt-327c2b3ae9dc",
+        "evt-820d07d9fe37"
+      ],
+      "summary": "Production impact is high for line-a with 79 minute maximum delay.",
+      "title": "Production impact assessment"
+    },
+    {
+      "agent_id": "quality-agent",
+      "confidence": 0.91,
+      "data": {
+        "max_scrap_rate_pct": 12.0,
+        "top_defect_code": "dimension_out_of_tolerance"
+      },
+      "facts": [
+        "Quality defect events reviewed: 13",
+        "Maximum scrap rate: 12.00%",
+        "Most common defect code: dimension_out_of_tolerance",
+        "Medium or higher quality events: 12"
+      ],
+      "recommendations": [
+        "Start containment for suspect product and hold affected lots until disposition.",
+        "Compare defect pattern against control plan, inspection records, and recent process changes."
+      ],
+      "severity": "critical",
+      "source_event_ids": [
+        "evt-38a8355cb762",
+        "evt-dc95a57d889f",
+        "evt-d67782eb13c0",
+        "evt-6ce209118a29",
+        "evt-8ca652f12c96",
+        "evt-fd5791d0f30f",
+        "evt-a4b8eb2788e9",
+        "evt-7d47bae2872d",
+        "evt-0a9f095e1591",
+        "evt-a04aa1c79a1e",
+        "evt-ff5152d7629f",
+        "evt-32197fb23201"
+      ],
+      "summary": "Quality risk is critical; top defect is dimension_out_of_tolerance with max scrap 12.00%.",
+      "title": "Quality containment assessment"
+    },
+    {
+      "agent_id": "maintenance-agent",
+      "confidence": 0.89,
+      "data": {
+        "max_repeat_count_2h": 7.0,
+        "max_z_score": 5.11,
+        "top_alarm_code": "VIB-221"
+      },
+      "facts": [
+        "Maintenance alarms reviewed: 7",
+        "Sensor anomalies reviewed: 10",
+        "Maximum repeated alarm count in two hours: 7",
+        "Maximum anomaly z score: 5.11",
+        "Most frequent alarm code: VIB-221"
+      ],
+      "recommendations": [
+        "Dispatch maintenance to inspect the equipment before continuing extended production.",
+        "Review the alarm history and verify whether the asset should be locked out under local procedure."
+      ],
+      "severity": "high",
+      "source_event_ids": [
+        "evt-bb54ddd9d06f",
+        "evt-47c221919629",
+        "evt-2dd2aaa0806e",
+        "evt-35565a24cdf4",
+        "evt-ff98470902a8",
+        "evt-41e6aa01202a",
+        "evt-152268b194a6",
+        "evt-fcf1efeb8de8",
+        "evt-698981baf761",
+        "evt-36686d93d7cb",
+        "evt-5db68e2e5a73",
+        "evt-46e5c4eb1d40"
+      ],
+      "summary": "Maintenance risk is high; top alarm VIB-221, max z score 5.11.",
+      "title": "Maintenance and asset health assessment"
+    },
+    {
+      "agent_id": "supply-agent",
+      "confidence": 0.84,
+      "data": {
+        "shortage_count": 0,
+        "supply_risk_count": 2
+      },
+      "facts": [
+        "Supplier lot risk events: 2",
+        "Material shortage risk events: 0",
+        "Context lot id: lot-supplier-red-7741",
+        "Most referenced supplier: supplier-red"
+      ],
+      "recommendations": [
+        "Quarantine suspect material and validate where used before additional consumption.",
+        "Ask supplier quality to review incoming inspection records and lot genealogy."
+      ],
+      "severity": "high",
+      "source_event_ids": [
+        "evt-d0ef98e1acdb",
+        "evt-88477f95d90c"
+      ],
+      "summary": "Supply risk is high with 2 lot risk events and 0 shortage signals.",
+      "title": "Supply and lot traceability assessment"
+    },
+    {
+      "agent_id": "safety-agent",
+      "confidence": 0.3,
+      "data": {
+        "near_miss_count": 0
+      },
+      "facts": [
+        "Safety observations reviewed: 0",
+        "Near miss observations: 0",
+        "Medium or higher safety events: 0"
+      ],
+      "recommendations": [
+        "No immediate safety escalation indicated from current evidence."
+      ],
+      "severity": "info",
+      "source_event_ids": [],
+      "summary": "Safety risk is info with 0 near miss observations.",
+      "title": "Safety and human risk assessment"
+    }
+  ],
+  "exception_type": "quality_escape_risk",
+  "governance_notes": [
+    "All high impact actions should remain human approved until your site validates policy and safety controls.",
+    "Treat generated recommendations as decision support, not as a certified manufacturing execution instruction.",
+    "Connect real systems through least privilege MCP tools and log all agent actions for auditability."
+  ],
+  "human_approval_required": true,
+  "line_id": "line-a",
+  "open_questions": [
+    "Who is the accountable human owner for containment, restart, and final disposition?"
+  ],
+  "priority_score": 100.0,
+  "recommended_actions": [
+    "Start containment for suspect product and hold affected lots until the quality leader approves disposition.",
+    "Dispatch maintenance to inspect the linked asset and confirm whether production can continue safely.",
+    "Trace material usage by lot and block further consumption of suspect material until reviewed.",
+    "Create a single exception record with evidence cards, owner, due time, and human approval checkpoint."
+  ],
+  "severity": "critical",
+  "site_id": "plant-01",
+  "summary": "Quality Escape Risk detected on line-a at plant-01. Top risk comes from quality containment assessment with overall severity critical.",
+  "triage_id": "triage-cd37c7c03c7f"
+}

@@ -1,0 +1,10 @@
+{
+  "incident_id": "inc-scrap-spike-line-a",
+  "site_id": "plant-01",
+  "line_id": "line-a",
+  "equipment_id": "press-017",
+  "order_id": "mo-2026-0601-042",
+  "product_id": "product-alpha",
+  "lot_id": "lot-supplier-red-7741",
+  "description": "Synthetic scrap spike with quality, maintenance, supply, and production evidence."
+}

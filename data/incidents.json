@@ -1,0 +1,16 @@
+{
+  "incidents": [
+    {
+      "description": "Synthetic exception where scrap rate rises while press vibration and supplier lot risk also appear.",
+      "equipment_id": "press-017",
+      "incident_id": "inc-scrap-spike-line-a",
+      "line_id": "line-a",
+      "lot_id": "lot-supplier-red-7741",
+      "order_id": "mo-2026-0601-042",
+      "product_id": "product-alpha",
+      "scenario": "scrap_spike",
+      "site_id": "plant-01",
+      "started_at": "2026-06-01T13:22:46Z"
+    }
+  ]
+}

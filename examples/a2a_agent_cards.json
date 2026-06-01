@@ -1,0 +1,148 @@
+{
+  "agent_cards": [
+    {
+      "agent_id": "production-agent",
+      "capabilities": [
+        "assess_production_impact",
+        "summarize_schedule_risk",
+        "request_quality_context"
+      ],
+      "description": "Assesses line status, OEE, throughput, order progress, and schedule impact.",
+      "endpoint": "http://localhost:8080/a2a/production-agent",
+      "input_contract": {
+        "context": "Factory exception context with site_id, line_id, equipment_id, order_id, product_id, and lot_id.",
+        "evidence_request": "Natural language or structured question from another agent."
+      },
+      "modalities": [
+        "text",
+        "json"
+      ],
+      "name": "Production Agent",
+      "output_contract": {
+        "evidence_card": "Agent scoped evidence card with severity, confidence, facts, recommendations, and source_event_ids."
+      },
+      "schema_version": "a2a-agent-card-0.1",
+      "trust_boundary": "Reference card only. Production use requires authentication, authorization, audit, and human approval policy."
+    },
+    {
+      "agent_id": "quality-agent",
+      "capabilities": [
+        "assess_quality_risk",
+        "recommend_containment",
+        "request_lot_history"
+      ],
+      "description": "Assesses defects, scrap spikes, control limit breaches, containment risk, and release readiness.",
+      "endpoint": "http://localhost:8080/a2a/quality-agent",
+      "input_contract": {
+        "context": "Factory exception context with site_id, line_id, equipment_id, order_id, product_id, and lot_id.",
+        "evidence_request": "Natural language or structured question from another agent."
+      },
+      "modalities": [
+        "text",
+        "json"
+      ],
+      "name": "Quality Agent",
+      "output_contract": {
+        "evidence_card": "Agent scoped evidence card with severity, confidence, facts, recommendations, and source_event_ids."
+      },
+      "schema_version": "a2a-agent-card-0.1",
+      "trust_boundary": "Reference card only. Production use requires authentication, authorization, audit, and human approval policy."
+    },
+    {
+      "agent_id": "maintenance-agent",
+      "capabilities": [
+        "assess_asset_health",
+        "recommend_inspection",
+        "request_process_window"
+      ],
+      "description": "Assesses alarms, sensor anomalies, repeat faults, and asset health risk.",
+      "endpoint": "http://localhost:8080/a2a/maintenance-agent",
+      "input_contract": {
+        "context": "Factory exception context with site_id, line_id, equipment_id, order_id, product_id, and lot_id.",
+        "evidence_request": "Natural language or structured question from another agent."
+      },
+      "modalities": [
+        "text",
+        "json"
+      ],
+      "name": "Maintenance Agent",
+      "output_contract": {
+        "evidence_card": "Agent scoped evidence card with severity, confidence, facts, recommendations, and source_event_ids."
+      },
+      "schema_version": "a2a-agent-card-0.1",
+      "trust_boundary": "Reference card only. Production use requires authentication, authorization, audit, and human approval policy."
+    },
+    {
+      "agent_id": "supply-agent",
+      "capabilities": [
+        "assess_lot_risk",
+        "trace_material_usage",
+        "recommend_material_hold"
+      ],
+      "description": "Assesses supplier lots, inventory readiness, material genealogy, and supply continuity risk.",
+      "endpoint": "http://localhost:8080/a2a/supply-agent",
+      "input_contract": {
+        "context": "Factory exception context with site_id, line_id, equipment_id, order_id, product_id, and lot_id.",
+        "evidence_request": "Natural language or structured question from another agent."
+      },
+      "modalities": [
+        "text",
+        "json"
+      ],
+      "name": "Supply Agent",
+      "output_contract": {
+        "evidence_card": "Agent scoped evidence card with severity, confidence, facts, recommendations, and source_event_ids."
+      },
+      "schema_version": "a2a-agent-card-0.1",
+      "trust_boundary": "Reference card only. Production use requires authentication, authorization, audit, and human approval policy."
+    },
+    {
+      "agent_id": "safety-agent",
+      "capabilities": [
+        "assess_safety_risk",
+        "recommend_area_control",
+        "request_supervisor_review"
+      ],
+      "description": "Assesses EHS observations and human risk signals for the affected area.",
+      "endpoint": "http://localhost:8080/a2a/safety-agent",
+      "input_contract": {
+        "context": "Factory exception context with site_id, line_id, equipment_id, order_id, product_id, and lot_id.",
+        "evidence_request": "Natural language or structured question from another agent."
+      },
+      "modalities": [
+        "text",
+        "json"
+      ],
+      "name": "Safety Agent",
+      "output_contract": {
+        "evidence_card": "Agent scoped evidence card with severity, confidence, facts, recommendations, and source_event_ids."
+      },
+      "schema_version": "a2a-agent-card-0.1",
+      "trust_boundary": "Reference card only. Production use requires authentication, authorization, audit, and human approval policy."
+    },
+    {
+      "agent_id": "supervisor-agent",
+      "capabilities": [
+        "triage_exception",
+        "create_action_plan",
+        "generate_executive_brief"
+      ],
+      "description": "Synthesizes agent evidence, prioritizes the exception, and creates a human approved action plan.",
+      "endpoint": "http://localhost:8080/a2a/supervisor-agent",
+      "input_contract": {
+        "context": "Factory exception context with site_id, line_id, equipment_id, order_id, product_id, and lot_id.",
+        "evidence_request": "Natural language or structured question from another agent."
+      },
+      "modalities": [
+        "text",
+        "json"
+      ],
+      "name": "Supervisor Agent",
+      "output_contract": {
+        "evidence_card": "Agent scoped evidence card with severity, confidence, facts, recommendations, and source_event_ids."
+      },
+      "schema_version": "a2a-agent-card-0.1",
+      "trust_boundary": "Reference card only. Production use requires authentication, authorization, audit, and human approval policy."
+    }
+  ]
+}
